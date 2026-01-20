@@ -7,3 +7,15 @@
 
 ## Weekly Agendas
 * Week 0
+
+## TL;DR Stuff
+
+### Late assignments: Not accepted without an extension
+* You have 2 no questions asked 3-day extensions. You just need to notify me if you're going to use one.
+
+### Attendance: Mandatory for lecture AND lab
+
+### Plagiarism: In this class, plagiarism is using someone else's assets or large swaths of code as if they were your own
+* Unless otherwise stated, you must make everything yourself
+* No AI at all in clone assignments
+* AI may be used in elaboration assignments for debugging and with prior approval from Karina
