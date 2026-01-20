@@ -1,10 +1,9 @@
 # Narrative Game Clone
 
-## Due: Monday, July 7, 10:00am
+## Due: Wednesday, January 28, 8:00am
 
 ## Goal
-* Review GameMaker
-* Review GML
+* Introduction to GameMaker and GML
 * Understand basics of game structure
 
 ## Description
