@@ -13,7 +13,7 @@ Perfectly means exactly like the original - sprites, feel, mechanics - everythin
 
 To help measure how you're doing, you'll be graded based on [this rubric](https://docs.google.com/spreadsheets/d/1YaPVgh78q9TVR9KHieu02lYSCFWNZSXQ2HRaPeO0CeM/edit?usp=sharing). In order to get a point in any given category your version must perfectly match the original. For example, if your on screen text doesn't function and look like the original, you will not receive a check in the "Dialog" category.
 
-Sound: For this assignment, I'm providing the sound files, which you can find on Discord.
+Sound: For this assignment, I'm providing the sound files, which you can find [here](https://drive.google.com/file/d/1_AOkwbOR_h6Efzq9EBjRHeyWxgB8-U4T/view?usp=sharing).
 
 Font: You can use any pixel font for this game
 
