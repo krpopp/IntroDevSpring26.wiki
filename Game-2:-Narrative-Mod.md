@@ -11,9 +11,7 @@
 ## Description
 Creatively and meaningfully elaborate on your narrative clone. Creatively means following your interests as a designer; meaningfully means that you should put thought into why and how you make the changes that you do.
 
-Though there are basic requirements you must meet for each of them. Please see the rubric below for more information about these requirements.
-
-To help measure how you're doing, you'll be graded based on [this rubric](https://docs.google.com/spreadsheets/d/1TOjGuI72tGNKCDWKWKuAXTQuOauP-oaU9CMWpisfH6M/edit?usp=sharing). 
+There are basic requirements you must meet for your mod, but you are expected to go beyond them in your mod's design. The grade for your mod is based on the design of your game, **not** on your meeting the minimum requirements. Please go over the information about these requirements and grading on [this rubric](https://docs.google.com/spreadsheets/d/1TOjGuI72tGNKCDWKWKuAXTQuOauP-oaU9CMWpisfH6M/edit?usp=sharing). 
 
 ## Assets
 * All visual assets must be created by you using Gamemaker's sprite editor, Aseprite, Photoshop, or something similar.
