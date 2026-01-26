@@ -4,6 +4,7 @@
 
 ## Assignments
 * Game 1: [Narrative Clone](https://github.com/krpopp/IntroDevSpring26/wiki/Game-1:-Narrative-Clone)
+* Game 2: [Narrative Mod](https://github.com/krpopp/IntroDevSpring26/wiki/Game-2:-Narrative-Mod)
 
 ## Slides
 * [Week 0](https://docs.google.com/presentation/d/1jiYWt6lSPYqvdxBZieNh-6pd5bjQKx2sEYxNcssiG2I/edit?usp=sharing)
