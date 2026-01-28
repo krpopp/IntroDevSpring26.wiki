@@ -8,6 +8,7 @@
 
 ## Slides
 * [Week 0](https://docs.google.com/presentation/d/1jiYWt6lSPYqvdxBZieNh-6pd5bjQKx2sEYxNcssiG2I/edit?usp=sharing)
+* [Week 1](https://docs.google.com/presentation/d/1fjdYwPVRpJmANFc2qqRIZ7E3hnrTuG6sK4CPT5QI-34/edit?usp=sharing)
 
 ## TL;DR Stuff
 
