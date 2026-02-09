@@ -3,3 +3,11 @@ Useful for: GameMaker/GML basis; common features seen in games; features needed 
 
 ## [Official GameMaker Reference](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/GML_Reference.htm)
 Useful for: Understanding build in variables and methods in GameMaker; understanding GameMaker's features and tools
+
+
+## Audio Resources
+* [Freesound.org](https://freesound.org/)
+* [Opengameart.org](https://opengameart.org/)
+* [Kenney Assets](https://kenney.nl/assets/category:Audio)
+* [Zapsplat.com](https://www.zapsplat.com/)
+* [BBC Sound Effects](https://sound-effects.bbcrewind.co.uk/)
