@@ -5,12 +5,14 @@
 ## Assignments
 * Game 1: [Narrative Clone](https://github.com/krpopp/IntroDevSpring26/wiki/Game-1:-Narrative-Clone)
 * Game 2: [Narrative Mod](https://github.com/krpopp/IntroDevSpring26/wiki/Game-2:-Narrative-Mod)
+* Game 3: [Action Clone](https://github.com/krpopp/IntroDevSpring26/wiki/Game-3:-Action-Clone)
 
 ## Slides
 * [Week 0](https://docs.google.com/presentation/d/1jiYWt6lSPYqvdxBZieNh-6pd5bjQKx2sEYxNcssiG2I/edit?usp=sharing)
 * [Week 1](https://docs.google.com/presentation/d/1fjdYwPVRpJmANFc2qqRIZ7E3hnrTuG6sK4CPT5QI-34/edit?usp=sharing)
 * [Week 2](https://docs.google.com/presentation/d/1J0VkCJSBM4vCKX6T-ceBExT2C8P47nfev1pZVaVHRS4/edit?usp=sharing)
 * [Week 3](https://docs.google.com/presentation/d/1wYIiTd502NoG5UcOrc1juNsTlT33AcCyv_2C57o-wtY/edit?usp=sharing)
+* [Week 4](https://docs.google.com/presentation/d/1HlbvOpfU7a7P0le27hlbAsow6p9ovc6VbEdbniz1txA/edit?usp=sharing)
 
 ## TL;DR Stuff
 
