@@ -17,7 +17,7 @@ To help measure how you're doing, you'll be graded based on [this rubric](https:
 Font: You can use any pixel font for this game
 
 ## Submission
-DM Karina your project on Discord.
+DM Karina your project YYZ on Discord.
 
 You should also include a self-evaluation - what went well? What didn't go so well? What did you learn?
 
