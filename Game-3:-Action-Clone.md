@@ -1,4 +1,4 @@
-# Narrative Game Clone
+# Action Game Clone
 
 ## Due: Wednesday, March 3, 8:00am
 
