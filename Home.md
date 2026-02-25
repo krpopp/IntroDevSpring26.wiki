@@ -13,6 +13,7 @@
 * [Week 2](https://docs.google.com/presentation/d/1J0VkCJSBM4vCKX6T-ceBExT2C8P47nfev1pZVaVHRS4/edit?usp=sharing)
 * [Week 3](https://docs.google.com/presentation/d/1wYIiTd502NoG5UcOrc1juNsTlT33AcCyv_2C57o-wtY/edit?usp=sharing)
 * [Week 4](https://docs.google.com/presentation/d/1HlbvOpfU7a7P0le27hlbAsow6p9ovc6VbEdbniz1txA/edit?usp=sharing)
+* [Week 5](https://docs.google.com/presentation/d/1LKe4pO-_z3AVpyC1DJdjgTyMM09CajeVB0v3NXL5UIs/edit?usp=sharing)
 
 ## TL;DR Stuff
 
