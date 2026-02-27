@@ -1,6 +1,6 @@
 # Action Game Clone
 
-## Due: Wednesday, March 3, 8:00am
+## Due: Monday, March 3, 8:00am
 
 ## Goal
 * Understand the use of vector math in games
