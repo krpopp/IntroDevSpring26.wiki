@@ -6,6 +6,7 @@
 * Game 1: [Narrative Clone](https://github.com/krpopp/IntroDevSpring26/wiki/Game-1:-Narrative-Clone)
 * Game 2: [Narrative Mod](https://github.com/krpopp/IntroDevSpring26/wiki/Game-2:-Narrative-Mod)
 * Game 3: [Action Clone](https://github.com/krpopp/IntroDevSpring26/wiki/Game-3:-Action-Clone)
+* Game 4: [Action Mod](https://github.com/krpopp/IntroDevSpring26/wiki/Game-4:-Action-Mod)
 
 ## Slides
 * [Week 0](https://docs.google.com/presentation/d/1jiYWt6lSPYqvdxBZieNh-6pd5bjQKx2sEYxNcssiG2I/edit?usp=sharing)
