@@ -7,6 +7,7 @@
 * Game 2: [Narrative Mod](https://github.com/krpopp/IntroDevSpring26/wiki/Game-2:-Narrative-Mod)
 * Game 3: [Action Clone](https://github.com/krpopp/IntroDevSpring26/wiki/Game-3:-Action-Clone)
 * Game 4: [Action Mod](https://github.com/krpopp/IntroDevSpring26/wiki/Game-4:-Action-Mod)
+* Game 5: [Card Clone](https://github.com/krpopp/IntroDevSpring26/wiki/Game-5:-Card-Clone)
 
 ## Slides
 * [Week 0](https://docs.google.com/presentation/d/1jiYWt6lSPYqvdxBZieNh-6pd5bjQKx2sEYxNcssiG2I/edit?usp=sharing)
@@ -17,6 +18,7 @@
 * [Week 5](https://docs.google.com/presentation/d/1LKe4pO-_z3AVpyC1DJdjgTyMM09CajeVB0v3NXL5UIs/edit?usp=sharing)
 * [Week 6](https://docs.google.com/presentation/d/1KyXxouiZ9GpIl1puFFS9OecvSv174W7pwdKB19AFAyw/edit?usp=sharing)
 * [Week 7](https://docs.google.com/presentation/d/1XxwB7D68QnxsWlJUnml9J4Tzpw3a82snzIlgeqWgACA/edit?usp=sharing)
+* [Week 8](https://docs.google.com/presentation/d/1qtyUYnBtXMyZUcBxShDrq-h52p5Nuso1P4TUSeC3lnY/edit?usp=sharing)
 
 ## TL;DR Stuff
 
