@@ -1,4 +1,4 @@
-# Gamemaker Mod
+# Card Mod
 
 ## Due: Monday, April 20, 8:00am EST
 
