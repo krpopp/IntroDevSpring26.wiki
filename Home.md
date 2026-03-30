@@ -8,6 +8,7 @@
 * Game 3: [Action Clone](https://github.com/krpopp/IntroDevSpring26/wiki/Game-3:-Action-Clone)
 * Game 4: [Action Mod](https://github.com/krpopp/IntroDevSpring26/wiki/Game-4:-Action-Mod)
 * Game 5: [Card Clone](https://github.com/krpopp/IntroDevSpring26/wiki/Game-5:-Card-Clone)
+* Game 6: [Card Mod](https://github.com/krpopp/IntroDevSpring26/wiki/Game-6:-Card-Mod)
 
 ## Slides
 * [Week 0](https://docs.google.com/presentation/d/1jiYWt6lSPYqvdxBZieNh-6pd5bjQKx2sEYxNcssiG2I/edit?usp=sharing)
