@@ -19,6 +19,7 @@
 * [Week 6](https://docs.google.com/presentation/d/1KyXxouiZ9GpIl1puFFS9OecvSv174W7pwdKB19AFAyw/edit?usp=sharing)
 * [Week 7](https://docs.google.com/presentation/d/1XxwB7D68QnxsWlJUnml9J4Tzpw3a82snzIlgeqWgACA/edit?usp=sharing)
 * [Week 8](https://docs.google.com/presentation/d/1qtyUYnBtXMyZUcBxShDrq-h52p5Nuso1P4TUSeC3lnY/edit?usp=sharing)
+* [Week 9](https://docs.google.com/presentation/d/1lEGHeRJq3fzd45WpgeeKEfHMec7hG0jCUKjgA68pdiM/edit?usp=sharing)
 
 ## TL;DR Stuff
 
