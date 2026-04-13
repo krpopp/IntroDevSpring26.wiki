@@ -1,14 +1,19 @@
 # Polished Game
 
-### Playtesting in-progress work will be all morning exercises going forward.
-### Current projects must be in your repo every Monday morning.
-### Beta Due: Monday, May 4, 8:00am EST
-### Final Due: Friday, May 8, 11:59pm EST
+### Due dates
+* Every Monday:
+  * Playtesting in-progress work
+  * Most recent project pushed to repo
+  * Task tracker updated
+* Beta Due: Monday, May 4, 8:00am EST
+* Extra Credit Playtest Report: Monday, May 4, 8:00am EST
+* Final Due: Friday, May 8, 11:59pm EST
 
 ## Goal
 * Refactor an existing code base
 * Introduce players to your game and clearly convey gameplay information
 * Polish a game
+* Practice project management 
 
 ## Description
 Polish and complete one of your elaboration assignments. Your focus on this assignment should be on making a game that feels finished. If your game is intended to be small, think of it as a complete version of your game. If you imagine your game being a longer experience than we have time to make, think of it as a vertical slice. You should be able to show this game to a stranger and they should be able to play, understand, and complete the game.
