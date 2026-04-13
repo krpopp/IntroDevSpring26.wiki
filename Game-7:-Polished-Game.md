@@ -1,4 +1,4 @@
-# Card Mod
+# Polished Game
 
 ### Playtesting in-progress work will be all morning exercises going forward.
 ### Current projects must be in your repo every Monday morning.
