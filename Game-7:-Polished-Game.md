@@ -9,6 +9,8 @@
 * Extra Credit Playtest Report: Monday, May 4, 8:00am EST
 * Final Due: Friday, May 8, 11:59pm EST
 
+## [Rubric](https://docs.google.com/spreadsheets/d/1PceGoaH75O5JsefqKjOSa5NLphaoI9Xho3i4cC5QVgs/edit?usp=sharing)
+
 ## Goal
 * Refactor an existing code base
 * Introduce players to your game and clearly convey gameplay information
