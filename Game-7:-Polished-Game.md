@@ -1,9 +1,9 @@
 # Card Mod
 
-## Playtesting in-progress work will be all morning exercises going forward.
-## Current projects must be in your repo every Monday morning.
-## Beta Due: Monday, May 4, 8:00am EST
-## Final Due: Friday, May 8, 11:59pm EST
+### Playtesting in-progress work will be all morning exercises going forward.
+### Current projects must be in your repo every Monday morning.
+### Beta Due: Monday, May 4, 8:00am EST
+### Final Due: Friday, May 8, 11:59pm EST
 
 ## Goal
 * Refactor an existing code base
