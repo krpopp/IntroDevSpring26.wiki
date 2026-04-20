@@ -6,7 +6,7 @@
   * Most recent project pushed to repo
   * Task tracker updated
 * Beta Due: Monday, May 4, 8:00am EST
-* Extra Credit Playtest Report: Monday, May 4, 8:00am EST
+* Extra Credit Playtest Report: Monday, May 4, 8:00am EST (Example report form [here](https://docs.google.com/document/d/1QcpMn5RKCSBzGsD4laO6o0byKb33etcxHeQgEV7fd0k/edit?usp=sharingl))
 * Final Due: Friday, May 8, 11:59pm EST
 
 ## [Rubric](https://docs.google.com/spreadsheets/d/1PceGoaH75O5JsefqKjOSa5NLphaoI9Xho3i4cC5QVgs/edit?usp=sharing)
